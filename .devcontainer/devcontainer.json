@@ -1,0 +1,33 @@
+{
+    "dockerComposeFile": "docker-compose.yaml",
+    "service": "devcontainer",
+    "remoteUser": "developer",
+    "workspaceFolder": "/workspace",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "llvm-vs-code-extensions.vscode-clangd",
+                "twxs.cmake"
+            ],
+            "settings": {
+                "terminal.integrated.defaultProfile.linux": "bash",
+                "clangd.path": "clangd-19",
+                "clangd.arguments": [
+                    "--clang-tidy",
+                    "--compile-commands-dir=build"
+                ],
+                "editor.formatOnSave": true,
+                "[c]": {
+                    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+                },
+                "lldb.launch.executable": "lldb-19",
+                "lldb.launch.lldbMiPath": "lldb-mi-19"
+            }
+        }
+    },
+    "containerEnv": {
+        "CC": "clang-19",
+        "CXX": "clang++-19",
+        "CMAKE_GENERATOR": "Ninja"
+    }
+}

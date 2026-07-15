@@ -1,0 +1,3 @@
+[submodule "client/libs/notcurses"]
+	path = client/libs/notcurses
+	url = https://github.com/dankamongmen/notcurses.git
